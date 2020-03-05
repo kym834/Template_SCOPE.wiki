@@ -7,12 +7,12 @@ maybe add in contact details for people to get in touch if they are interested i
 
 # Kymberley Scroggie
 
+![duck](https://user-images.githubusercontent.com/61669512/75945672-01e1ee80-5eef-11ea-858a-c084862c638a.jpeg)
+
 A little intro
 
 
 
-Photos if people are okay with this
+Can add in photos as I have but this should be an opt in option for each person
 
-
-![duck](https://user-images.githubusercontent.com/61669512/75945672-01e1ee80-5eef-11ea-858a-c084862c638a.jpeg)
 
