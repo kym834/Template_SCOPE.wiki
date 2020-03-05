@@ -7,7 +7,7 @@
 # Projects
 [Project 1](https://github.com/kym834/Template_SCOPE/wiki/Project-1)
 
-# Events
+# Events/Community Involvement
 [Upcoming Events](https://github.com/kym834/Template_SCOPE/wiki/Upcoming-Events)
 
 [Past Events](https://github.com/kym834/Template_SCOPE/wiki/Past-Events)
