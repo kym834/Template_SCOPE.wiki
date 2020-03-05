@@ -1,7 +1,7 @@
 # SCOPE
 [About Us](https://github.com/kym834/Template_SCOPE/wiki/About-Us)
 
-[Our Team ??](https://github.com/kym834/Template_SCOPE/wiki/Our-Team)
+[Our Team ??](https://github.com/kym834/Template_SCOPE/wiki/Our-Team--%3F%3F)
 
 [Join our Team](https://github.com/kym834/Template_SCOPE/wiki/How-to-join)
 # Projects
