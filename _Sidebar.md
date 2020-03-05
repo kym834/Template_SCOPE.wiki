@@ -8,6 +8,7 @@
 [Project 1](https://github.com/kym834/Template_SCOPE/wiki/Project-1)
 
 # Events
-
+[Up Coming Events](https://github.com/kym834/Template_SCOPE/wiki/Up-Coming-Events)
+[Past Events](https://github.com/kym834/Template_SCOPE/wiki/Past-Events)
 # Publications
 [List of Our Publications](https://github.com/kym834/Template_SCOPE/wiki/List-of-Our-Publications)
