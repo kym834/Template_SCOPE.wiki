@@ -7,7 +7,7 @@
 # Projects
 [Project 1](https://github.com/kym834/Template_SCOPE/wiki/Project-1)
 
-# Outreach Activities
+# Up Coming Events
 
 # Publications
 [List of Our Publications](https://github.com/kym834/Template_SCOPE/wiki/List-of-Our-Publications)
