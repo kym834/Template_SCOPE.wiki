@@ -1,5 +1,7 @@
 # Alice Motion
 
+![duck2](https://user-images.githubusercontent.com/61669512/75946269-bf211600-5ef0-11ea-86b5-d72067857e2c.jpg)
+
 A little intro
 
 maybe add in contact details for people to get in touch if they are interested in joining us?
