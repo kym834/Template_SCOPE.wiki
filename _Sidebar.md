@@ -7,6 +7,8 @@
 # Projects
 [Project 1](https://github.com/kym834/Template_SCOPE/wiki/Project-1)
 
+[Breaking Good Project](https://github.com/kym834/Template_SCOPE/wiki/Breaking-Good)
+
 # Events/Community Involvement
 [Upcoming Events](https://github.com/kym834/Template_SCOPE/wiki/Upcoming-Events)
 
