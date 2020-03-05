@@ -13,7 +13,7 @@ A little intro
 
 
 
-Can add in photos as I have but this should be an opt in option for each person. 
+Can add in photos as I have but this should be an opt in for each person. 
 
 Maybe add in contact details?
 
