@@ -1,0 +1,1 @@
+We are a research group based at the University of Sydney, Australia. We are involved in a number of projects all based around science, communication, outreach, participation and eduction. 
