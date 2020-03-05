@@ -2,6 +2,8 @@
 
 ![duck2](https://user-images.githubusercontent.com/61669512/75946411-217a1680-5ef1-11ea-948d-c2085447e2b7.jpg)
 
+![duck2](https://user-images.githubusercontent.com/61669512/75946448-45d5f300-5ef1-11ea-9954-c987339ca521.jpg)
+
 A little intro
 
 maybe add in contact details for people to get in touch if they are interested in joining us?
