@@ -12,6 +12,7 @@ A little intro
 A little intro
 
 
+Each person to fill this in themselves or transfer the intro we have written from LabArchives
 
 Can add in photos as I have but this should be an opt in for each person. 
 
